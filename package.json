@@ -21,7 +21,7 @@
     "astro": "^7.4.4",
     "html-to-text": "^10.0.1",
     "mailparser": "^3.14.1",
-    "sharp": "^0.35.5",
+    "sharp": "^0.35.6",
     "yaml": "^2.9.1"
   },
   "devDependencies": {
